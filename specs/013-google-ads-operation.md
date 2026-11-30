@@ -37,7 +37,7 @@ El histórico de la hoja dice que de cada 10 consultas, 7 terminan en visita, y 
 - Otras comunas: "residencia adulto mayor" + vitacura, lo barnechea, la reina, providencia y ñuñoa.
 - Generales, limitadas por la zona: "residencia para adultos mayores", [residencia adulto mayor] (exacta; la de frase quedó detenida el 2026-10-29 por su costo por conversión), "residencias adultos mayores", "residencia tercera edad".
 
-**Negativas (71 desde el 2026-11-17; el detalle de las agregadas después del 13 está en el registro):**
+**Negativas (72 desde el 2026-11-30; el detalle de las agregadas después del 13 está en el registro):**
 
 - Cuidados que la residencia no ofrece: "casa de reposo", "casas de reposo", "casa reposo", cuidado, cuidados, enfermería, postrado.
 - Asilos: asilo, asilos.
@@ -124,14 +124,15 @@ El resultado es una nota en [013-ads-log.md](013-ads-log.md): gasto, clics, conv
 | 2026-11-08 | Revisión semanal adelantada del 9 (ver el registro): límite de puja a $400, presupuesto a $2.300 y 2 negativas; se mantiene "Maximizar clics" |
 | 2026-11-17 | Revisión semanal del 16 (ver el registro): 8 textos destacados, 4 imágenes, 2 negativas y botón de WhatsApp; puja y presupuesto sin cambios |
 | 2026-11-24 | Revisión semanal del 23 (ver el registro): CTR de 15 %, 4 conversiones a $4.356, botón de WhatsApp aprobado; presupuesto a $2.200 para diciembre, límite sin cambios |
-| 2026-11-30 | Revisión semanal y cierre de noviembre |
+| 2026-11-30 | Revisión semanal (ver el registro): 1 conversión, de una búsqueda por el nombre; noviembre cierra en unos $79.800 con IVA; negativa "santiago centro"; límite sin cambios |
+| 2026-12-07 | Revisión semanal |
 
 ## Pendientes (al 2026-11-24)
 
 Google Ads se trabaja en la sesión dedicada a la campaña (Francisco, 2026-11-01).
 
-1. **Revisión del 2026-11-30:** si el costo por conversión sube de $10.000, volver el límite a $350. Cierre de noviembre en Facturación. El presupuesto de $2.200 al día ya rige para diciembre.
-2. **Botón de WhatsApp (12 clics del 17 al 24; mensaje de inicio cambiado el 24, de nuevo en revisión):** "Conversation started" sigue en 0. El 30, ver si Google aprobó el cambio y buscar en WhatsApp los chats con "vi su anuncio": esos vienen del anuncio.
+1. **Revisión del 2026-12-07:** el límite se mide con las dos últimas semanas: si el costo por conversión pasa de $10.000, volver a $350 (del 17 al 30 de noviembre fue de unos $6.200). Ver también cuántas conversiones vienen de búsquedas genéricas y no del nombre de la residencia.
+2. **Botón de WhatsApp (mensaje nuevo aprobado; 16 clics del 17 al 30):** "Conversation started" sigue en 0 y no ha llegado ningún chat con "vi su anuncio". Si el 7 sigue igual, el botón abre WhatsApp pero nadie escribe: evaluar quitarlo para que esos clics vayan a la página.
 3. **Puja por conversiones:** se mantiene "Maximizar clics" (decisión del 2026-11-08): unas 2 conversiones por semana no bastan. Antes de cambiar, dejar como principal solo "Clic en WhatsApp o formulario".
 4. **Palabras sin apariciones:** "hogar adulto mayor las condes", "residencia adultos mayores las condes" y "residencia adulto mayor providencia" (esta, 0 del 8 al 16) no gastan ni estorban; las búsquedas que buscan caen igual en "residencias adultos mayores".
 5. **"residencia adulto mayor lo barnechea":** "Apto (limitado)" por nivel de calidad bajo.

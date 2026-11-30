@@ -38,6 +38,7 @@ Un renglón por cambio en Google Ads, Analytics u otra plataforma de publicidad 
 | 2026-11-17 | Google Ads | Cuatro imágenes en la campaña, de la biblioteca de la cuenta y sin personas: comedor (cuadrada y horizontal), jardín y pileta | Google estimaba +4,6 % de CTR con imágenes; pendiente 5 de la revisión del 8 | No | Francisco ("ajusta lo que corresponda para que FUNCIONE bien") |
 | 2026-11-17 | Google Ads | Recurso de mensaje de WhatsApp a nivel de cuenta: botón "Enviar un mensaje" al número de NRC, mensaje de inicio "Hola, quiero agendar una visita a Nuestra Residencia", descripción "Agenda tu visita por WhatsApp". Google agregó la conversión principal "Conversation started" | Casi todas las consultas llegan por WhatsApp; el botón abre el chat directo desde el anuncio | No | Francisco ("sí, activa el botón de WhatsApp") |
 | 2026-11-24 | Google Ads | Mensaje de inicio del botón de WhatsApp: de "Hola, quiero agendar una visita a Nuestra Residencia" a "Hola, vi su anuncio y quiero agendar una visita". Quedó en revisión de Google | El mensaje anterior era igual al del botón de `/visita/` y no se sabía qué chats venían del anuncio | No | Francisco ("sí, cámbialo y sube todo a GH") |
+| 2026-11-30 | Google Ads | Negativa de frase "santiago centro" | Término con clics del 25 al 30: comuna fuera de la zona | No | Francisco ("revisa") |
 | 2026-11-24 | Google Ads | Presupuesto de $2.300 a $2.200 al día | El acordado para diciembre ($80.000 al mes); se adelanta para no dejar un cambio para el 1. En noviembre baja apenas el tope | No | Francisco ("revisa Google ADS y si hay que cambiar o actualizar alguna configuración") |
 
 ## Revisiones
@@ -163,3 +164,12 @@ Período: 8 al 16 de noviembre, con el límite de $400 y $2.300 al día.
 - **Límite de puja:** se queda en $400, porque la conversión cuesta menos de $10.000.
 - **Hecho ese día:** presupuesto a $2.200 al día.
 - **Chats de WhatsApp con el mensaje de inicio (lectura del mismo día):** desde el 17 llegó uno, el 18 de noviembre; recibió la bienvenida y el 23 se le respondió pidiendo día y datos, sin respuesta aún. El mensaje de inicio es igual al del botón de `/visita/`, así que no se puede saber si vino del anuncio o del sitio. Con 12 clics en el botón y un solo chat, casi nadie que lo toca llega a escribir.
+
+### 2026-11-30 (revisión semanal y cierre de noviembre)
+
+- **Campaña, 25 al 30 de noviembre:** 430 apariciones, 36 clics, CTR 8,4 %, $12.396 antes de IVA, 1 conversión. Esa conversión vino de una búsqueda por el nombre y la dirección de la residencia, no de una búsqueda genérica.
+- **Dos semanas (17 al 30):** 5 conversiones por unos $31.000 antes de IVA, cerca de $6.200 cada una. El límite de puja se queda en $400.
+- **Botón de WhatsApp:** Google aprobó el mensaje nuevo. Del 17 al 30, 242 apariciones y 16 clics ($5.608). "Conversation started" sigue en 0, y en WhatsApp no hay ningún chat con "vi su anuncio".
+- **Términos de búsqueda:** residencias y hogares de adultos mayores, más dos búsquedas por el nombre o la dirección. Una de otra comuna: se agregó "santiago centro" como negativa.
+- **Facturación:** noviembre lleva $79.754 de costo neto con IVA al día 30, dentro de los $80.000. El cobro es el 1 de diciembre.
+- **Hecho ese día:** negativa "santiago centro".
