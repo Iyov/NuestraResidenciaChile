@@ -135,9 +135,9 @@ Google Ads se trabaja en la sesión dedicada a la campaña (Francisco, 2026-11-0
 1. **Zona ampliada (desde el 2026-11-30):** el 7, comparar apariciones, clics y conversiones de la Región Metropolitana con las 6 comunas, y revisar los términos de búsqueda: si llegan búsquedas de otras comunas sin interés en la zona oriente, agregar negativas.
 2. **Revisión del 2026-12-07:** el límite se mide con las dos últimas semanas: si el costo por conversión pasa de $10.000, volver a $350 (del 17 al 30 de noviembre fue de unos $6.200). Ver también cuántas conversiones vienen de búsquedas genéricas y no del nombre de la residencia.
 3. **Botón de WhatsApp (mensaje nuevo aprobado; 16 clics del 17 al 30):** "Conversation started" sigue en 0 y no ha llegado ningún chat con "vi su anuncio". Si el 7 sigue igual, el botón abre WhatsApp pero nadie escribe: evaluar quitarlo para que esos clics vayan a la página.
-3. **Puja por conversiones:** se mantiene "Maximizar clics" (decisión del 2026-11-08): unas 2 conversiones por semana no bastan. Antes de cambiar, dejar como principal solo "Clic en WhatsApp o formulario".
-4. **Palabras sin apariciones:** "hogar adulto mayor las condes", "residencia adultos mayores las condes" y "residencia adulto mayor providencia" (esta, 0 del 8 al 16) no gastan ni estorban; las búsquedas que buscan caen igual en "residencias adultos mayores".
-5. **"residencia adulto mayor lo barnechea":** "Apto (limitado)" por nivel de calidad bajo.
+4. **Puja por conversiones:** se mantiene "Maximizar clics" (decisión del 2026-11-08): unas 2 conversiones por semana no bastan. Antes de cambiar, dejar como principal solo "Clic en WhatsApp o formulario".
+5. **Palabras sin apariciones:** "hogar adulto mayor las condes", "residencia adultos mayores las condes" y "residencia adulto mayor providencia" (esta, 0 del 8 al 16) no gastan ni estorban; las búsquedas que buscan caen igual en "residencias adultos mayores".
+6. **"residencia adulto mayor lo barnechea":** "Apto (limitado)" por nivel de calidad bajo.
 
 ## Decisiones abiertas
 
