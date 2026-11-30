@@ -258,7 +258,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
 9. **Search Console:** abrir el informe del 2026-11-15 y ver qué URL da 403. El inicio, `/visita/`, `/contact/` y la entrada de la habitación individual responden 200.
 10. **Pedir a Don Humberto** el "consentimiento voluntario de ingreso" y el Reglamento Interno, que el contrato tipo exige y no tenemos.
 11. **Visitas el sábado:** actualizar `/visita/` (con el sí de Francisco) y el horario en la base de respuestas.
-12. **Informe de noviembre para Don Humberto** (formato de la decisión 13), para entregar a inicios de diciembre.
+12. **Informe de noviembre para Don Humberto:** redactado el 2026-11-30 (DOCX y PDF en `InformesNRC/2026-11/` y en Drive) y dejado como borrador en el Gmail de NRC, con el PDF adjunto y Nico y Cristian en CC. Lo envía Francisco.
 
 **Baja / cuando haya tiempo**
 
