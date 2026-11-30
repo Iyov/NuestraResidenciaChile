@@ -22,7 +22,7 @@ El histórico de la hoja dice que de cada 10 consultas, 7 terminan en visita, y 
 | | Valor |
 |---|---|
 | Tipo | Búsqueda, sin socios de búsqueda ni Red de Display |
-| Presupuesto | $2.200 al día desde el 24 de noviembre (tope de Google: unos $66.900 al mes antes de IVA, cerca de $79.600 cobrados); $2.300 desde el 8 de noviembre, $2.200 desde el 1 de noviembre y antes $2.750 |
+| Presupuesto | $1.050 al día desde el 30 de noviembre: la otra mitad del presupuesto va a Meta (Francisco: "mitad y mitad"). Tope de Google: unos $31.900 al mes antes de IVA, cerca de $38.000 cobrados. Antes: $2.200 desde el 24 de noviembre; $2.300 desde el 8 de noviembre, $2.200 desde el 1 de noviembre y antes $2.750 |
 | Puja | Maximizar clics, con límite de $400 por clic (desde el 2026-11-08; $350 desde el 1 de noviembre, $300 desde el 29 de octubre y antes $400) |
 | Zona | Personas que están en la Región Metropolitana desde el 2026-11-30 (Francisco: "necesito que llegue a más gente"); las 6 comunas de antes (Las Condes, Vitacura, Lo Barnechea, La Reina, Providencia y Ñuñoa) siguen en la lista para comparar su rendimiento con el resto. Las negativas de otras comunas siguen excluyendo las búsquedas que las nombran |
 | Dispositivos | Celulares y tablets; computadores con ajuste de -80 % desde el 2026-10-29 (se puja el 20 % de lo normal) |
@@ -59,6 +59,20 @@ Las búsquedas por el nombre de otras residencias se excluyen a medida que apare
 - Vínculos a sitio: "Agenda tu visita" (`/contact/`, con el horario de visitas; se mantiene ahí porque un vínculo debe llevar a una página distinta de la del anuncio) y "Conoce la residencia" (`/about-us/`).
 
 Cada texto sale de un hecho aprobado: [002-faq-base.md](002-faq-base.md) (horario de visitas, experiencia, habitación individual) y [008-facts.md](008-facts.md) (H-02, H-07 y H-14).
+
+## Meta (Facebook e Instagram)
+
+Prueba aprobada por Francisco el 2026-11-30: "probemos con meta, dejemos mitad y mitad de presupuesto". El flyer y los textos también los aprobó él.
+
+| | Valor |
+|---|---|
+| Cuenta | Cuenta publicitaria de NRC en Meta, con la misma tarjeta de Google Ads |
+| Campaña | "NRC WhatsApp - Flyer diciembre 2026", objetivo Interacción, destino solo WhatsApp (sin Messenger ni Instagram Direct) |
+| Presupuesto | $1.800 al día, el mínimo que acepta Meta para esta campaña ($1.747), del 1 de diciembre a las 00:00 al 19 de diciembre a las 23:59: unos $34.200 más IVA |
+| Público | 7 km alrededor de Parque Arauco (Las Condes, Vitacura y parte de Providencia, La Reina, Ñuñoa y Lo Barnechea); edad sugerida 40 a 65+; sin ampliar la zona. Meta calcula mal las comunas sueltas: con dos o más, el público sube a todo Santiago |
+| Anuncio | Flyer de `Publicidad/Meta/2026-12/` (feed 1080 × 1350; historias y estados 1080 × 1920); texto principal y título de FAQ-05, 06, 07, 11 y 14; botón "Enviar mensaje de WhatsApp"; mejoras automáticas de Meta apagadas |
+| Chat | Primer mensaje sugerido: "Hola, vi su anuncio en Facebook/Instagram y quiero agendar una visita". Meta reemplaza la bienvenida de WhatsApp Business en estos chats; el saludo es MSG-08 acortado a 300 caracteres (el máximo de Meta) |
+| Medición | Conversaciones iniciadas, en el Administrador de anuncios. El sitio no tiene píxel de Meta |
 
 ## Medición
 
@@ -126,9 +140,11 @@ El resultado es una nota en [013-ads-log.md](013-ads-log.md): gasto, clics, conv
 | 2026-11-24 | Revisión semanal del 23 (ver el registro): CTR de 15 %, 4 conversiones a $4.356, botón de WhatsApp aprobado; presupuesto a $2.200 para diciembre, límite sin cambios |
 | 2026-11-30 | Revisión semanal (ver el registro): 1 conversión, de una búsqueda por el nombre; noviembre cierra en unos $79.800 con IVA; negativa "santiago centro"; límite sin cambios |
 | 2026-11-30 | Zona ampliada a toda la Región Metropolitana (Francisco) |
-| 2026-12-07 | Revisión semanal: efecto de la zona ampliada |
+| 2026-11-30 | Campaña de Meta publicada, del 1 al 19 de diciembre; Google baja a $1.050 al día (Francisco) |
+| 2026-12-07 | Revisión semanal: efecto de la zona ampliada en Google y primera semana de Meta |
+| 2026-12-19 | Termina la prueba de Meta: comparar costo por conversación con Google y decidir cómo sigue el presupuesto hasta fin de mes |
 
-## Pendientes (al 2026-11-24)
+## Pendientes (al 2026-11-30)
 
 Google Ads se trabaja en la sesión dedicada a la campaña (Francisco, 2026-11-01).
 
@@ -138,8 +154,8 @@ Google Ads se trabaja en la sesión dedicada a la campaña (Francisco, 2026-11-0
 4. **Puja por conversiones:** se mantiene "Maximizar clics" (decisión del 2026-11-08): unas 2 conversiones por semana no bastan. Antes de cambiar, dejar como principal solo "Clic en WhatsApp o formulario".
 5. **Palabras sin apariciones:** "hogar adulto mayor las condes", "residencia adultos mayores las condes" y "residencia adulto mayor providencia" (esta, 0 del 8 al 16) no gastan ni estorban; las búsquedas que buscan caen igual en "residencias adultos mayores".
 6. **"residencia adulto mayor lo barnechea":** "Apto (limitado)" por nivel de calidad bajo.
+7. **Meta (desde el 2026-12-01):** el 1, confirmar que Meta aprobó el anuncio y que empezó a entregar. El 7, contar conversaciones y chats con "vi su anuncio en Facebook/Instagram". Del 20 al 31 de diciembre solo corre Google: el 19 decidir si se extiende Meta o si Google vuelve a unos $2.200 al día.
 
 ## Decisiones abiertas
 
-- Si parte del presupuesto va a Meta, que es lo que nombra el contrato.
 - Conversiones avanzadas e importación desde la hoja: siguen apagadas hasta que Toto las apruebe (REQ-006).
