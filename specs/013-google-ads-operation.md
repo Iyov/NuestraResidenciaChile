@@ -24,7 +24,7 @@ El histórico de la hoja dice que de cada 10 consultas, 7 terminan en visita, y 
 | Tipo | Búsqueda, sin socios de búsqueda ni Red de Display |
 | Presupuesto | $2.200 al día desde el 24 de noviembre (tope de Google: unos $66.900 al mes antes de IVA, cerca de $79.600 cobrados); $2.300 desde el 8 de noviembre, $2.200 desde el 1 de noviembre y antes $2.750 |
 | Puja | Maximizar clics, con límite de $400 por clic (desde el 2026-11-08; $350 desde el 1 de noviembre, $300 desde el 29 de octubre y antes $400) |
-| Zona | Personas que están en Las Condes, Vitacura, Lo Barnechea, La Reina, Providencia y Ñuñoa |
+| Zona | Personas que están en la Región Metropolitana desde el 2026-11-30 (Francisco: "necesito que llegue a más gente"); las 6 comunas de antes (Las Condes, Vitacura, Lo Barnechea, La Reina, Providencia y Ñuñoa) siguen en la lista para comparar su rendimiento con el resto. Las negativas de otras comunas siguen excluyendo las búsquedas que las nombran |
 | Dispositivos | Celulares y tablets; computadores con ajuste de -80 % desde el 2026-10-29 (se puja el 20 % de lo normal) |
 | Idioma | Español |
 | Destino | `https://nuestraresidenciachile.cl/visita/`, página propia de la campaña (fuente en `automation/wordpress/landing-visita.html`) |
@@ -125,14 +125,16 @@ El resultado es una nota en [013-ads-log.md](013-ads-log.md): gasto, clics, conv
 | 2026-11-17 | Revisión semanal del 16 (ver el registro): 8 textos destacados, 4 imágenes, 2 negativas y botón de WhatsApp; puja y presupuesto sin cambios |
 | 2026-11-24 | Revisión semanal del 23 (ver el registro): CTR de 15 %, 4 conversiones a $4.356, botón de WhatsApp aprobado; presupuesto a $2.200 para diciembre, límite sin cambios |
 | 2026-11-30 | Revisión semanal (ver el registro): 1 conversión, de una búsqueda por el nombre; noviembre cierra en unos $79.800 con IVA; negativa "santiago centro"; límite sin cambios |
-| 2026-12-07 | Revisión semanal |
+| 2026-11-30 | Zona ampliada a toda la Región Metropolitana (Francisco) |
+| 2026-12-07 | Revisión semanal: efecto de la zona ampliada |
 
 ## Pendientes (al 2026-11-24)
 
 Google Ads se trabaja en la sesión dedicada a la campaña (Francisco, 2026-11-01).
 
-1. **Revisión del 2026-12-07:** el límite se mide con las dos últimas semanas: si el costo por conversión pasa de $10.000, volver a $350 (del 17 al 30 de noviembre fue de unos $6.200). Ver también cuántas conversiones vienen de búsquedas genéricas y no del nombre de la residencia.
-2. **Botón de WhatsApp (mensaje nuevo aprobado; 16 clics del 17 al 30):** "Conversation started" sigue en 0 y no ha llegado ningún chat con "vi su anuncio". Si el 7 sigue igual, el botón abre WhatsApp pero nadie escribe: evaluar quitarlo para que esos clics vayan a la página.
+1. **Zona ampliada (desde el 2026-11-30):** el 7, comparar apariciones, clics y conversiones de la Región Metropolitana con las 6 comunas, y revisar los términos de búsqueda: si llegan búsquedas de otras comunas sin interés en la zona oriente, agregar negativas.
+2. **Revisión del 2026-12-07:** el límite se mide con las dos últimas semanas: si el costo por conversión pasa de $10.000, volver a $350 (del 17 al 30 de noviembre fue de unos $6.200). Ver también cuántas conversiones vienen de búsquedas genéricas y no del nombre de la residencia.
+3. **Botón de WhatsApp (mensaje nuevo aprobado; 16 clics del 17 al 30):** "Conversation started" sigue en 0 y no ha llegado ningún chat con "vi su anuncio". Si el 7 sigue igual, el botón abre WhatsApp pero nadie escribe: evaluar quitarlo para que esos clics vayan a la página.
 3. **Puja por conversiones:** se mantiene "Maximizar clics" (decisión del 2026-11-08): unas 2 conversiones por semana no bastan. Antes de cambiar, dejar como principal solo "Clic en WhatsApp o formulario".
 4. **Palabras sin apariciones:** "hogar adulto mayor las condes", "residencia adultos mayores las condes" y "residencia adulto mayor providencia" (esta, 0 del 8 al 16) no gastan ni estorban; las búsquedas que buscan caen igual en "residencias adultos mayores".
 5. **"residencia adulto mayor lo barnechea":** "Apto (limitado)" por nivel de calidad bajo.
