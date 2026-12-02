@@ -313,7 +313,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
   - Según Francisco, los $80.000 de publicidad salen de la mensualidad transferida, como decía el correo de acuerdos del 2026-05-28.
   - Francisco envió el correo el 2026-12-02 con sus datos bancarios y un pantallazo de Facturación de Google Ads. Ese día la facturación mostraba un saldo de CLP 82.038 y un costo neto de noviembre de CLP 80.903, cifra aún en proceso. Siguiente paso: esperar la transferencia; con ella, Francisco paga el saldo y los anuncios vuelven a publicarse.
 - **Lectura del 2026-12-02 (tarde):** no hay formularios nuevos (el último es el ID 29) ni correos de prospectos.
-  - La interesada del anuncio de Meta que dio todos los datos pidió visitar hoy a las 15:30. Francisco lo está confirmando con la residencia. Cuando quede confirmada, se ingresa por el formulario (origen WhatsApp).
+  - La interesada que dio todos los datos por WhatsApp pidió visitar hoy a las 15:30. Francisco confirmó la visita para el jueves 2026-12-03 a las 15:30. El asistente la ingresó por el formulario como **ID 30** (origen WhatsApp, autovalente) y completó en la hoja edad, `Agendo Visita` = Si, fecha, hora, `Estado` y `Seguimiento` = Activo.
   - Una de las que solo había enviado el mensaje de inicio respondió: la visita queda pendiente; es para ella misma y pide valores y dirección. Se le respondió con FAQ-01, FAQ-08 y FAQ-06; Francisco lo envió el 2026-12-02. Falta su respuesta.
   - Un chat anterior dijo que el precio es muy elevado para su presupuesto. Francisco reaccionó al mensaje y la conversación quedó cerrada.
   - Karla y el otro chat del anuncio no han respondido.
