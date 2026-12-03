@@ -1,0 +1,22 @@
+- [Responder en español](reply-in-spanish.md) — toda la comunicación con Francisco, también el chat
+- [Commit y push tras cada cambio](commit-means-push.md) — sin ramas; subir a GH siempre que cambie algo, sin esperar que lo pida
+- [Commits solo como Iyov y en español](commits-only-as-iyov.md) — sin Co-Authored-By de Claude ni otras cuentas; correo usach; mensajes en español
+- [Carpetas solo locales, sin documentar](local-only-folders-undocumented.md) — lo ignorado en git no se menciona en README ni docs; lista de carpetas
+- [Credenciales: en .env, no nombrar el archivo antiguo](credentials-file-never-named.md) — Toto.txt salió del proyecto; no mencionarlo en el repo público
+- [Resolver detalles menores directo](resolve-small-details-directly.md) — sin "atado": no convertirlos en pendientes ni preguntas
+- [Menos pasos manuales](minimize-manual-steps.md) — quiere que el asistente haga la operación; automatizar o reducir a un clic antes de pedirle algo
+- [Leer la hoja viva yo mismo](read-live-sheet-yourself.md) — todas las columnas y los chats de WhatsApp; no preguntarle a Francisco; datos de personas nunca al repo
+- [Chrome DEV y clasp push](use-chrome-dev-browser.md) — navegador oficial del proyecto; Chrome Trina solo para leer el Gmail USACH; todo clasp push autorizado sin preguntar
+- [Presupuesto de publicidad](ads-budget-agreement.md) — $80.000 al mes, máximo $100.000; Francisco decide solo, el asistente ajusta dentro de eso
+- [Informe para Don Humberto](report-for-don-humberto.md) — ejecutivo, mismo formato que los anteriores, con nombres de prospectos, costo de Ads resumido desde octubre, sin notas técnicas, DOCX en Drive; scripts de armado en InformesNRC/2026-10/fuente
+- [DH preguntó por la fila #18](dh-followup-row-18.md) — consultora de Metrogas, no prospecto; ya aclarado con DH
+- [Recontacto por WhatsApp Web](whatsapp-web-recontact.md) — autorizado leer nombres, teléfonos y chats; revisar chat antes; enviar solo con su sí
+- [Copia local de respuestas NRC](nrc-local-response-export.md) — ruta del xlsx en `data/`, solo encabezados, no es la hoja viva
+- [Cuándo ingresar un prospecto](prospect-entry-criteria.md) — contactos de WhatsApp a la hoja solo con más datos y si quiere visitar; a quien pide visita, pedirle los datos del formulario
+- [Hoja: una celda por vez](sheets-one-cell-at-a-time.md) — en Sheets desde Chrome, las tabulaciones quedan dentro de la celda; comprobar con gviz
+- [Mensajes a DH cortos y simples](dh-short-simple-messages.md) — tiene más de 80 años; preguntas breves, carril aparte del informe
+- [Google Ads en sesión aparte](google-ads-separate-session.md) — no mezclar Ads con prospectos, informes ni correos
+- [Cambios en Drive aprobados](drive-changes-approved.md) — subir y reemplazar archivos de su Drive sin preguntar; borrar no
+- [Transcribir audios de WhatsApp](whatsapp-audio-transcription.md) — faster-whisper local; descargar el .ogg, transcribir y borrarlo
+- [Correos: revisión y CC](email-review-and-cc.md) — borrador y sí de Francisco antes de enviar; Nico y Cristian en CC con DH
+- [Pagos de Don Humberto](dh-payments-history.md) — transferencias recibidas y baja a $250.000 desde septiembre; revisar en USACH antes de indicar montos
