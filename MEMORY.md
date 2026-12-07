@@ -337,7 +337,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
 - **Lectura del 2026-12-07 (WhatsApp, correo, hoja y bandeja de Meta):**
   - Sin formularios nuevos: el último es el ID 30, y su `Visita realizada` sigue vacía (visita del 2026-12-03). En el correo no hay prospectos ni respuesta de Don Humberto.
   - En la bandeja de Meta solo hay un proveedor de software geriátrico por Instagram. El aviso por correo de un comentario en Facebook (2026-12-04) no se pudo abrir: el navegador no tiene permiso en facebook.com.
-  - Borradores nuevos en WhatsApp Web, sin enviar:
+  - Borradores nuevos en WhatsApp Web; Francisco los envió todos el 2026-12-07:
     - el hombre de 86 años que antes cerró por precio volvió a escribir desde el anuncio (está cotizando): precio otra vez, con invitación a visitar;
     - contacto antiguo (escribió el 2026-11-06) que volvió desde el sitio web pidiendo información: información general y para quién busca;
     - una persona del anuncio de Instagram que ya dio todos los datos (persona mayor de 84 años, autovalente) y pregunta la ubicación: dirección, precio, habitación y día de la visita. Se ingresa por el formulario cuando elija el día;
