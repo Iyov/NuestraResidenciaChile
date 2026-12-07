@@ -344,7 +344,12 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - un chat del anuncio que solo envió el mensaje de inicio: MSG-07;
     - la hija del Centro de Día (2026-11-16) pide visitar el **jueves 2026-12-10 a las 10:30** y pregunta por el servicio por día. El borrador dice que Francisco lo coordina con la residencia y le confirma, le pide su email y dice que el servicio por día aún se está definiendo. Falta que Francisco confirme el horario con la residencia; después se ingresa por el formulario.
   - **ID 30, visita del 2026-12-03:** no hay registro de qué pasó. Frank confirmó el 2026-12-02 que podía recibirla; después de esa fecha no hay mensajes en su chat, ni en los de Frank o Nico, ni correos. Francisco le preguntó a Frank y él respondió el 2026-12-07 que **sí fue**. En la hoja quedaron `Visita realizada` = Si, `Ingresó?` = No Aún y el `Estado` actualizado. Francisco le envió el 2026-12-07 un mensaje que agradece la visita y le pregunta qué le pareció. Falta su respuesta.
-  - **Reunión en la residencia, 2026-12-07 a las 18:00:** Don Humberto le pidió a Francisco, por el correo USACH, ir a una reunión con Cristian. Francisco confirmó que va. El tema no se indicó; probablemente sea el pago pendiente de noviembre.
+  - **Reunión en la residencia, 2026-12-07 a las 18:00:** Don Humberto le pidió a Francisco, por el correo USACH, ir a una reunión con Cristian. Francisco confirmó que va. El tema no se indicó. El asistente le preparó un resumen de una página para llevar (`InformesNRC/2026-12/`), con:
+    - el pago de noviembre;
+    - Google Ads detenido;
+    - el anuncio de Meta (del 1 al 6/12: 12 conversaciones, $5.955 gastados, $496 por conversación, 773 personas alcanzadas);
+    - los temas pendientes: servicio por día, estadías temporales y proveedores;
+    - los 15 prospectos activos: los 11 activos de la hoja (IDs 11, 13, 14, 19, 20, 21, 23, 24, 26, 28 y 29), el ID 30 y tres contactos de WhatsApp aún sin fila.
   - Respuestas del 2026-12-07 a los mensajes enviados: la hija del Centro de Día confirmará la visita del jueves 10, porque su hermana también quiere ir; la persona del anuncio de Instagram que dio todos los datos solo agradeció.
   - Ya respondidos por Francisco, sin respuesta nueva: tres chats del 4 y 5 de diciembre, el número de Estados Unidos y la consulta de Instagram del 2026-12-03.
   - La consulta del sitio del 2026-12-03 cerró: es para su papá y no tienen el presupuesto.
