@@ -343,6 +343,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - una persona del anuncio de Instagram que ya dio todos los datos (persona mayor de 84 años, autovalente) y pregunta la ubicación: dirección, precio, habitación y día de la visita. Se ingresa por el formulario cuando elija el día;
     - un chat del anuncio que solo envió el mensaje de inicio: MSG-07;
     - la hija del Centro de Día (2026-11-16) pide visitar el **jueves 2026-12-10 a las 10:30** y pregunta por el servicio por día. El borrador dice que Francisco lo coordina con la residencia y le confirma, le pide su email y dice que el servicio por día aún se está definiendo. Falta que Francisco confirme el horario con la residencia; después se ingresa por el formulario.
+  - **ID 30, visita del 2026-12-03:** no hay registro de qué pasó. Frank confirmó el 2026-12-02 que podía recibirla; después de esa fecha no hay mensajes en su chat, ni en los de Frank o Nico, ni correos. Hay un borrador para Frank en WhatsApp Web que pregunta si fue y cómo le fue. Con su respuesta se llena `Visita realizada`.
   - Ya respondidos por Francisco, sin respuesta nueva: tres chats del 4 y 5 de diciembre, el número de Estados Unidos y la consulta de Instagram del 2026-12-03.
   - La consulta del sitio del 2026-12-03 cerró: es para su papá y no tienen el presupuesto.
   - Proveedores, no prospectos: arriendo de camas clínicas (2026-12-03) y una empresa (TARGONEX SPA). Las ofertas de proveedores se le envían a Don Humberto.
