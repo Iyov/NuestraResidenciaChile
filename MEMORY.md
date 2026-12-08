@@ -360,6 +360,14 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - el anuncio de Meta (del 1 al 6/12: 12 conversaciones, $5.955 gastados, $496 por conversación, 773 personas alcanzadas);
     - los temas pendientes: servicio por día, estadías temporales y proveedores;
     - los 15 prospectos activos: los 11 activos de la hoja (IDs 11, 13, 14, 19, 20, 21, 23, 24, 26, 28 y 29), el ID 30 y tres contactos de WhatsApp aún sin fila.
+  - **Minuta de la reunión (Francisco, 2026-12-08).** Asistieron Don Humberto, Cristian, José Antonio (asistente de Cristian) y Francisco.
+    - **Oferta de diciembre, 20 % de descuento:** válida para contratos firmados hasta el 2026-12-31, por un año como mínimo; los primeros 6 meses pagan 20 % menos sobre 32 UF + IVA (25,6 UF + IVA). Tareas: un flyer con el precio antes y después; campañas nuevas en Google Ads y Meta Ads y actualizar las actuales; ofrecerla a todos los prospectos activos y a los que desistieron siendo autovalentes porque no les alcanzaba.
+    - **Productos nuevos para cotizar** (para un adulto mayor, con desayuno, almuerzo y cena, más la comisión de Francisco por cada contrato):
+      1. Estadía de día, de 10:00 a 22:00. Propuesta: 2 UF.
+      2. Estadía de día y noche, desde las 10:00–12:00 hasta las 12:00 del día siguiente, con habitación. Propuesta: 3 UF.
+      3. Packs de 3, 5 y 7 días (2, 4 y 6 noches), mismo horario de entrada y salida. Sin propuesta de precio.
+    - **Acuerdos:** Francisco averigua los precios de la competencia para estos productos y la situación económica actual; el sueldo se paga después de la reunión.
+    - Pendiente: comprobar en el correo USACH que llegó el pago (ver la nota de pagos de Don Humberto).
   - Respuestas del 2026-12-07 a los mensajes enviados: la hija del Centro de Día confirmará la visita del jueves 10, porque su hermana también quiere ir; la persona del anuncio de Instagram que dio todos los datos solo agradeció.
   - Ya respondidos por Francisco, sin respuesta nueva: tres chats del 4 y 5 de diciembre, el número de Estados Unidos y la consulta de Instagram del 2026-12-03.
   - La consulta del sitio del 2026-12-03 cerró: es para su papá y no tienen el presupuesto.
