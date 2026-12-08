@@ -344,7 +344,16 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - un chat del anuncio que solo envió el mensaje de inicio: MSG-07;
     - la hija del Centro de Día (2026-11-16) pide visitar el **jueves 2026-12-10 a las 10:30** y pregunta por el servicio por día. El borrador dice que Francisco lo coordina con la residencia y le confirma, le pide su email y dice que el servicio por día aún se está definiendo. Falta que Francisco confirme el horario con la residencia; después se ingresa por el formulario.
   - **ID 30, visita del 2026-12-03:** no hay registro de qué pasó. Frank confirmó el 2026-12-02 que podía recibirla; después de esa fecha no hay mensajes en su chat, ni en los de Frank o Nico, ni correos. Francisco le preguntó a Frank y él respondió el 2026-12-07 que **sí fue**. En la hoja quedaron `Visita realizada` = Si, `Ingresó?` = No Aún y el `Estado` actualizado. Francisco le envió el 2026-12-07 un mensaje que agradece la visita y le pregunta qué le pareció. Falta su respuesta.
-  - **Reunión en la residencia, 2026-12-07 a las 18:00:** Don Humberto le pidió a Francisco, por el correo USACH, ir a una reunión con Cristian. Francisco confirmó que va. El tema no se indicó. El asistente le preparó un resumen de una página para llevar (`InformesNRC/2026-12/`), con:
+  - **Lectura del 2026-12-08:** sin formularios nuevos (el último es el ID 30).
+  - **ID 30:** respondió el 2026-12-07 que la residencia le pareció bien, pero le preocupa que la persona mayor tiene problemas de marcha y pregunta si tendrá asistencia para desplazarse al comedor o al jardín. Es una pregunta de elegibilidad, que decide Francisco (FAQ-04). Hay un borrador con FAQ-13 que dice que se consulta con el equipo de la residencia; hay que preguntarle a Frank o al equipo.
+  - **ID 24:** respondió el 2026-12-07 por correo, sin texto, el hilo "Solicito horario para visitar", con copia a Don Humberto, Nico, Cristian y un contacto nuevo de una empresa. El borrador de "responder a todos" en Gmail ofrece los horarios de visita y le pide día y hora.
+  - Borradores nuevos en WhatsApp Web:
+    - una persona del anuncio de Facebook (68 años, autovalente, para ella misma) pregunta disponibilidad y precio de una pieza individual con baño: dirección, precio, habitación y día de visita. Ya dio nombre y email; se ingresa cuando elija el día;
+    - otra del anuncio que pide el valor de la individual y dice que es autovalente: precio, lo que incluye, y pedido de datos y día;
+    - tres que solo enviaron el mensaje de inicio o un saludo: MSG-07.
+  - Un chat del anuncio pide trabajo en turnos de noche o de día, y llamó: no es prospecto.
+  - Proveedores por correo: servicios de fonoaudiología, y frutas, verduras y aseo con despacho semanal (Comercial Spring).
+- **Reunión en la residencia, 2026-12-07 a las 18:00:** Don Humberto le pidió a Francisco, por el correo USACH, ir a una reunión con Cristian. Francisco confirmó que va. El tema no se indicó. El asistente le preparó un resumen de una página para llevar (`InformesNRC/2026-12/`), con:
     - el pago de noviembre;
     - Google Ads detenido;
     - el anuncio de Meta (del 1 al 6/12: 12 conversaciones, $5.955 gastados, $496 por conversación, 773 personas alcanzadas);
