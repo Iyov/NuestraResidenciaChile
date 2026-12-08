@@ -351,6 +351,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - una persona del anuncio de Facebook (68 años, autovalente, para ella misma) pregunta disponibilidad y precio de una pieza individual con baño: dirección, precio, habitación y día de visita. Ya dio nombre y email; se ingresa cuando elija el día;
     - otra del anuncio que pide el valor de la individual y dice que es autovalente: precio, lo que incluye, y pedido de datos y día;
     - tres que solo enviaron el mensaje de inicio o un saludo: MSG-07.
+  - Francisco envió el 2026-12-08 todos los borradores (los 6 de WhatsApp y el correo al ID 24).
   - Un chat del anuncio pide trabajo en turnos de noche o de día, y llamó: no es prospecto.
   - Proveedores por correo: servicios de fonoaudiología, y frutas, verduras y aseo con despacho semanal (Comercial Spring).
 - **Reunión en la residencia, 2026-12-07 a las 18:00:** Don Humberto le pidió a Francisco, por el correo USACH, ir a una reunión con Cristian. Francisco confirmó que va. El tema no se indicó. El asistente le preparó un resumen de una página para llevar (`InformesNRC/2026-12/`), con:
