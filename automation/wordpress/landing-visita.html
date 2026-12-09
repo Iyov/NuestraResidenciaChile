@@ -27,16 +27,62 @@
 #nrc-formulario{margin-top:20px}
 #nrc-formulario iframe{width:100%;height:1250px;border:0;border-radius:12px;background:#fff}
 .nrc-pie{font-size:.9rem;color:#51626a;margin-top:28px;text-align:center}
+.nrc-oferta{position:relative;overflow:hidden;display:grid;gap:24px;align-items:center;background:linear-gradient(135deg,#1d4a3f 0%,#2f6f5e 100%);color:#fff;border-radius:22px;padding:28px 20px;margin:4px 0 34px;box-shadow:0 10px 30px rgba(29,74,63,.25)}
+.nrc-oferta:before{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06)}
+.nrc-oferta{grid-template-columns:minmax(0,1fr)}
+.nrc-oferta>*{position:relative;min-width:0}
+.nrc-eti{display:inline-block;background:#e9a13b;color:#1d4a3f;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.nrc-oferta h2{color:#fff;font-size:2.1rem;line-height:1.1;margin:0 0 18px}
+.nrc-oferta h2 span{color:#f6c66f}
+.nrc-precios{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;margin-bottom:18px}
+.nrc-precio{border-radius:14px;padding:14px 16px}
+.nrc-precio small{display:block;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.78rem;opacity:.85}
+.nrc-precio.antes{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.nrc-precio.antes b{font-size:1.7rem;text-decoration:line-through;text-decoration-color:#e0574a;text-decoration-thickness:3px;opacity:.85}
+.nrc-precio.ahora{background:#fff;color:#1d4a3f}
+.nrc-precio.ahora b{font-size:2.3rem;line-height:1.05}
+.nrc-precio em{display:block;font-style:normal;font-size:.88rem;margin-top:2px}
+.nrc-detalle{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.nrc-detalle li{padding-left:30px;position:relative;font-size:1.02rem}
+.nrc-detalle li:before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#e9a13b;color:#1d4a3f;font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.nrc-oferta .nrc-btn.form{background:#fff;color:#1d4a3f;border-color:#fff}
+.nrc-oferta .nrc-nota{color:rgba(255,255,255,.8)}
+.nrc-flyer img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .nrc-fija{display:none}
-@media(max-width:600px){.nrc-visita{padding:18px 10px}#nrc-formulario iframe{height:1700px}}
+@media(max-width:600px){.nrc-oferta{padding:24px 16px}.nrc-oferta h2{font-size:1.85rem}.nrc-precios{grid-template-columns:1fr 1.4fr;gap:8px}.nrc-precio{padding:12px}.nrc-precio.antes b{font-size:1.35rem}.nrc-precio.ahora b{font-size:1.9rem}.nrc-visita{padding:18px 10px}#nrc-formulario iframe{height:1700px}}
 @media(max-width:799px){.nrc-lp{padding-bottom:96px}.nrc-fija{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -2px 10px rgba(0,0,0,.12)}.nrc-fija .nrc-btn{display:block;width:100%;text-align:center}}
-@media(min-width:800px){.nrc-hero{grid-template-columns:1.05fr .95fr}.nrc-hero h1{font-size:2.5rem}.nrc-hero img{height:440px}.nrc-lista{grid-template-columns:repeat(2,1fr)}.nrc-fotos{grid-template-columns:repeat(4,1fr)}.nrc-fotos img{height:240px}}
+@media(min-width:800px){.nrc-oferta{grid-template-columns:1.15fr .85fr;padding:40px 38px;gap:36px}.nrc-oferta h2{font-size:3rem}.nrc-precio.ahora b{font-size:2.8rem}.nrc-hero{grid-template-columns:1.05fr .95fr}.nrc-hero h1{font-size:2.5rem}.nrc-hero img{height:440px}.nrc-lista{grid-template-columns:repeat(2,1fr)}.nrc-fotos{grid-template-columns:repeat(4,1fr)}.nrc-fotos img{height:240px}}
 </style>
 <div class="nrc-lp">
   <header>
     <img src="https://nuestraresidenciachile.cl/wp-content/uploads/2026/06/Nuestra-Residencia-Chile-Logo-simple-Con-Texto-768x768.png" alt="Nuestra Residencia Chile" width="54" height="54">
     <strong>Nuestra Residencia · Las Condes</strong>
   </header>
+
+  <section class="nrc-oferta" id="oferta">
+    <div>
+      <span class="nrc-eti">Oferta de diciembre</span>
+      <h2>6 meses con <span>20 % de descuento</span></h2>
+      <div class="nrc-precios">
+        <div class="nrc-precio antes"><small>Antes</small><b>32 UF</b><em>+ IVA al mes</em></div>
+        <div class="nrc-precio ahora"><small>Ahora</small><b>25,6 UF</b><em>+ IVA al mes, los primeros 6 meses</em></div>
+      </div>
+      <ul class="nrc-detalle">
+        <li>Para contratos firmados hasta el <b>31 de diciembre de 2026</b>.</li>
+        <li>Contrato por un año como mínimo; desde el séptimo mes, 32 UF + IVA al mes.</li>
+        <li>Habitación individual con baño privado.</li>
+        <li>Desayuno, almuerzo y cena, aseo diario y actividades incluidas.</li>
+      </ul>
+      <div class="nrc-cta">
+        <a class="nrc-btn wa" href="https://wa.me/56965291181?text=Hola%2C%20vi%20la%20oferta%20de%20diciembre%20y%20quiero%20agendar%20una%20visita" target="_blank" rel="noopener" onclick="nrcClic('whatsapp')">Quiero la oferta: escríbenos</a>
+        <button type="button" class="nrc-btn form" onclick="nrcFormulario()">Agenda tu visita</button>
+      </div>
+      <p class="nrc-nota">Valores por persona, en UF más IVA. Visita sin compromiso.</p>
+    </div>
+    <div class="nrc-flyer">
+      <img src="https://nuestraresidenciachile.cl/wp-content/uploads/2026/12/oferta-diciembre-20-descuento-nuestra-residencia-768x960.png" srcset="https://nuestraresidenciachile.cl/wp-content/uploads/2026/12/oferta-diciembre-20-descuento-nuestra-residencia-768x960.png 768w, https://nuestraresidenciachile.cl/wp-content/uploads/2026/12/oferta-diciembre-20-descuento-nuestra-residencia.png 1080w" sizes="(min-width:800px) 420px, 100vw" alt="Oferta de diciembre: 6 meses con 20 % de descuento, de 32 UF a 25,6 UF + IVA al mes" width="768" height="960">
+    </div>
+  </section>
 
   <section class="nrc-hero">
     <div>
