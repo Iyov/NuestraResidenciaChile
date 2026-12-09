@@ -9,4 +9,4 @@ No responder a esta persona ([prospecta]; teléfono +569 XXXX XXXX; también cre
 
 **Why:** Francisco decidió el 2026-12-09 cortar el contacto y no la considera candidata.
 
-**How to apply:** al revisar WhatsApp, si aparece este número o su grupo, no dejar borradores.
+**How to apply:** el 2026-12-09 quedó un único mensaje de cierre en borrador (solo autovalentes, sin cupo para ella, con respeto); después de ese mensaje, al revisar WhatsApp, si aparece este número o su grupo, no dejar borradores.
