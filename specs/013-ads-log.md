@@ -180,3 +180,12 @@ Período: 8 al 16 de noviembre, con el límite de $400 y $2.300 al día.
 - **Términos de búsqueda:** residencias y hogares de adultos mayores, más dos búsquedas por el nombre o la dirección. Una de otra comuna: se agregó "santiago centro" como negativa.
 - **Facturación:** noviembre lleva $79.754 de costo neto con IVA al día 30, dentro de los $80.000. El cobro es el 1 de diciembre.
 - **Hecho ese día:** negativa "santiago centro" y, a pedido de Francisco, zona ampliada a toda la Región Metropolitana. Quedaron propuestos y sin aplicar: volver a mostrar el anuncio en computadores, quitar el botón de WhatsApp y abrir Meta con parte del presupuesto.
+
+### 2026-12-12 (efecto de la oferta de diciembre)
+
+Montos antes de IVA. La oferta entró en Meta y Google el 2026-12-08 en la noche; se compara del 1 al 8 con del 9 al 11.
+
+- **Google Ads, 1 al 11 de diciembre:** 665 apariciones, 52 clics, $12.039 y 3 conversiones (una el 1 y dos el 4). El 2 no hubo entrega. Del 9 al 11: 152 apariciones, 13 clics (CTR 8,6 %), $3.095 y 0 conversiones; no hay conversiones desde el 5. La promoción "20% de descuento en Primeros 6 meses" quedó aprobada: 76 apariciones y 2 clics.
+- **Meta, anuncio "Flyer residencia - WhatsApp":** del 1 al 8, 20 conversaciones con $9.391 ($470 por conversación, unos $1.170 al día); del 9 al 11, ya con el flyer de la oferta, 4 conversaciones con $5.345 ($1.336 por conversación, unos $1.780 al día, casi el presupuesto completo). Al cambiar el contenido, Meta reinicia el aprendizaje del anuncio; tres días no bastan para concluir.
+- **Gasto de diciembre:** con los presupuestos actuales (Google $1.050 al día todo el mes; Meta $1.800 al día hasta el 19) el mes cierra cerca de $67.000 antes de IVA, unos $79.000 con IVA, dentro del tope.
+- **Para decidir el 2026-12-19, cuando termina Meta:** la oferta sigue hasta el 15 de enero, así que se evalúa extender Meta con los números del 12 al 18.
