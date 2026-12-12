@@ -51,6 +51,7 @@ Un renglón por cambio en Google Ads, Analytics u otra plataforma de publicidad 
 | 2026-12-12 | Google Ads | Negativas "requisitos" (amplia), "nuevo comienzo" y "el bosque" (frase) | Búsquedas informativas, de otra residencia y de otra comuna en el informe de términos | No | Asistente (REQ-001) |
 | 2026-12-12 | Google Ads | "residencias adultos mayores" pasa de frase a exacta: se agrega [residencias adultos mayores] y se detiene la de frase. Con "Maximizar clics" Google no acepta pujas por palabra, así que se acota la concordancia | Del 1 al 12 se llevó el 69 % del gasto ($8.284) con 1 conversión; 27 de sus 36 clics vinieron de búsquedas que Google no muestra | No | Francisco ("baja la puja en Google") |
 | 2026-12-12 | Meta | Ubicaciones: se quitan Instagram Reels y Apps y sitios web (Audience Network); el resto sigue automático. Presupuesto, público y fechas sin cambios | Del 1 al 11: Reels $1.513 sin conversaciones; Audience Network $451 con 1 de mala calidad | No | Francisco ("sí, sácalos") |
+| 2026-12-12 | Google Ads | Título "Calidad de Vida Senior" reemplazado por "Residencia Cerca De Vitacura" (el anuncio ya tenía el máximo de 15 títulos). Google no encontró problemas de políticas | "residencia adulto mayor vitacura" casi no se mostraba por nivel de calidad bajo: el anuncio no nombraba Vitacura. El título quitado tenía 20 impresiones y 0 clics del 1 al 12 | No | Francisco ("sí, agrega el título con Vitacura") |
 
 ## Revisiones
 
