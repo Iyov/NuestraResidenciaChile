@@ -35,7 +35,7 @@ El histórico de la hoja dice que de cada 10 consultas, 7 terminan en visita, y 
 - Autovalentes: "residencia adulto mayor autovalente", "residencia adultos mayores autovalentes", "senior living santiago".
 - Las Condes: "residencia adultos mayores las condes", "residencia adulto mayor las condes", "residencia senior las condes", "residencia tercera edad las condes", "hogar adulto mayor las condes".
 - Otras comunas: "residencia adulto mayor" + vitacura, lo barnechea, la reina, providencia y ñuñoa.
-- Generales, limitadas por la zona: "residencia para adultos mayores", [residencia adulto mayor] (exacta; la de frase quedó detenida el 2026-10-29 por su costo por conversión), "residencias adultos mayores", "residencia tercera edad".
+- Generales, limitadas por la zona: "residencia para adultos mayores", [residencia adulto mayor] (exacta; la de frase quedó detenida el 2026-10-29 por su costo por conversión), [residencias adultos mayores] (exacta desde el 2026-12-12; la de frase quedó detenida porque se llevaba el 69 % del gasto con 1 conversión), "residencia tercera edad".
 
 **Negativas (72 desde el 2026-11-30; el detalle de las agregadas después del 13 está en el registro):**
 
@@ -70,6 +70,7 @@ Prueba aprobada por Francisco el 2026-11-30: "probemos con meta, dejemos mitad y
 | Cuenta | Cuenta publicitaria de NRC en Meta, con la misma tarjeta de Google Ads |
 | Campaña | "NRC WhatsApp - Flyer diciembre 2026", objetivo Interacción, destino solo WhatsApp (sin Messenger ni Instagram Direct) |
 | Presupuesto | $1.800 al día, el mínimo que acepta Meta para esta campaña ($1.747), del 1 de diciembre a las 00:00 al 19 de diciembre a las 23:59: unos $34.200 más IVA |
+| Ubicaciones | Automáticas, salvo Instagram Reels y Apps y sitios web (Audience Network), quitadas el 2026-12-12: del 1 al 11 de diciembre gastaron $1.964 con 1 conversación de mala calidad |
 | Público | 7 km alrededor de Parque Arauco (Las Condes, Vitacura y parte de Providencia, La Reina, Ñuñoa y Lo Barnechea); edad sugerida 40 a 65+; sin ampliar la zona. Meta calcula mal las comunas sueltas: con dos o más, el público sube a todo Santiago |
 | Anuncio | Desde el 2026-12-08, flyer de la oferta de diciembre (`InformesNRC/2026-12/`, feed 1080 × 1350; historias y estados 1080 × 1920), con texto principal de la oferta y título "20 % de descuento los primeros 6 meses"; Meta lo aprobó el 2026-12-09. Antes, flyer de `Publicidad/Meta/2026-12/` con texto y título de FAQ-05, 06, 07, 11 y 14; botón "Enviar mensaje de WhatsApp"; mejoras automáticas de Meta apagadas |
 | Chat | Primer mensaje sugerido: "Hola, vi su anuncio en Facebook/Instagram y quiero agendar una visita". Meta reemplaza la bienvenida de WhatsApp Business en estos chats; el saludo es MSG-08 acortado a 300 caracteres (el máximo de Meta) |
