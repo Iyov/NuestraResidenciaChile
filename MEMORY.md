@@ -419,6 +419,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - tres contactos nuevos del anuncio (uno busca habitación para una mujer de 77 años): información completa y datos de MSG-07;
     - una consulta del sitio (13/12) dio sus datos: persona de 90 años **con movilidad reducida**; borrador con dirección, precio y oferta, y pregunta cómo se desplaza y si necesita ayuda para vestirse o bañarse;
     - una consulta del anuncio (13/12) para su marido de 83 años: se viste solo, **no se baña solo** y camina con bastón; pidió el valor. Borrador con precio y oferta, la evaluación de salud sin costo y una invitación a visitar. **Elegibilidad de ambos: la decide Francisco.**
+    - Francisco envió los 5 borradores el 2026-12-14.
   - Un chat del 13/12 pidió avisarle a una residente que a las 12:30 le enviaría un Uber; no se respondió y ya pasó la hora. No es prospecto.
   - Correo: proveedores (un kinesiólogo y Comercial Spring otra vez). WordPress avisó el 13/12 que el usuario `fbarrientos` pidió cambiar el correo de administración del sitio; falta confirmar el cambio con el enlace del correo. **Confirmar con Francisco que fue él;** el asistente no hizo clic.
     - Una consulta del 08/12 pidió foto de la habitación y si es mixta; Francisco respondió que sí es mixta. Falta la foto de la habitación: `/visita/` no tiene fotos de habitaciones.
