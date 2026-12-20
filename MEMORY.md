@@ -420,6 +420,16 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
     - una consulta del sitio (13/12) dio sus datos: persona de 90 años **con movilidad reducida**; borrador con dirección, precio y oferta, y pregunta cómo se desplaza y si necesita ayuda para vestirse o bañarse;
     - una consulta del anuncio (13/12) para su marido de 83 años: se viste solo, **no se baña solo** y camina con bastón; pidió el valor. Borrador con precio y oferta, la evaluación de salud sin costo y una invitación a visitar. **Elegibilidad de ambos: la decide Francisco.**
     - Francisco envió los 5 borradores el 2026-12-14.
+- **Lectura del 2026-12-20 (domingo, 21:00):** sin formularios nuevos (el último es el ID 36) ni correos de prospectos. Muchos chats del anuncio del 15 al 19/12 sin responder. **Ojo:** varios piden cupo para personas que no son autovalentes (semivalente en silla de ruedas, demencia leve, Alzheimer, Parkinson, 91 años semivalente); la elegibilidad la decide Francisco. Los borradores no prometen nada: dan precio y oferta, recuerdan que la residencia es para autovalentes y que hay una evaluación de salud sin costo antes de cualquier ingreso.
+  - Borradores en WhatsApp Web (12):
+    - tres que solo enviaron el mensaje de inicio o preguntaron la dirección, uno que pidió visita y no podía ese día, una vecina del sector (consulta del sitio): información completa y datos de MSG-07;
+    - hombre de 92 años (dio email): información y pide nombres y autovalencia;
+    - contacto del 14/12 (mujer de 77 años con Parkinson, "autovalente pero a veces semivalente") que pedía visita el miércoles o jueves a las 16:00: disculpa, ofrece martes 22 o miércoles 23 a las 15:00 y la evaluación;
+    - papá de 76 con demencia leve, mamá de 83 con Alzheimer, persona de 91 semivalente y mujer de 90 en silla de ruedas: precio, oferta, evaluación y visita;
+    - a Frank: si la visita del ID 36 del viernes 18 se hizo (no hay registro).
+  - **ID 24:** escribió el 18/12 desde otro número pidiendo enviar la información completa (servicios, valor mensual y fotos) a sus hijos, por correo y por WhatsApp; dice que es totalmente autovalente según sus médicos. **Falta el sí de Francisco** para escribirles (destinatarios nuevos indicados por la propia prospecta).
+  - No son prospectos: una persona que busca trabajo de aseo o cuidadora (18/12), Momentum Plus por WhatsApp (16/12), camas en arriendo y email marketing (Francisco ya les dijo que no el 15/12).
+  - Respuestas a los borradores del 14/12: el contacto del anuncio del 14/12 terminado en 6106 era publicidad de email marketing; los demás no respondieron.
   - Un chat del 13/12 pidió avisarle a una residente que a las 12:30 le enviaría un Uber; no se respondió y ya pasó la hora. No es prospecto.
   - Correo: proveedores (un kinesiólogo y Comercial Spring otra vez). WordPress avisó el 13/12 que el usuario `fbarrientos` pidió cambiar el correo de administración del sitio; falta confirmar el cambio con el enlace del correo. **Confirmar con Francisco que fue él;** el asistente no hizo clic.
     - Una consulta del 08/12 pidió foto de la habitación y si es mixta; Francisco respondió que sí es mixta. Falta la foto de la habitación: `/visita/` no tiene fotos de habitaciones.
