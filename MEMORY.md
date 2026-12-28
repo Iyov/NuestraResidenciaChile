@@ -431,10 +431,11 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
 - **Lectura del 2026-12-28 (correo, WhatsApp, Meta y TikTok):**
   - **ID 37 (nuevo, ingresado por el formulario):** 84 años, autovalente, para ella misma; dio sus datos el 25/12, pidió visita el 27/12 y pregunta a qué habitación corresponde el valor. Borrador con precio, condiciones y días de visita.
   - **ID 33:** retomó la búsqueda y visitó con su amiga el sábado 26/12 (según ella; falta confirmar quién las recibió). En la hoja: fecha, `Visita realizada` = Si y `Estado`. Borrador: pregunta qué les pareció, reenvía la información y ofrece la evaluación de salud.
-  - Sin fila, con borrador: papá semivalente (se pregunta en qué necesita ayuda); dependencia alta y demencia (se le dice que no tenemos ese servicio); la consulta del 13/12 por una persona de 90 años con movilidad reducida volvió a pedir visita (se le repregunta cómo se desplaza); dos postulantes (una mandó su CV por WhatsApp: falta reenviarlo a Don Humberto).
+  - Sin fila, con borrador: papá semivalente (se pregunta en qué necesita ayuda); dependencia alta y demencia (se le dice que no tenemos ese servicio); la consulta del 13/12 por una persona de 90 años con movilidad reducida volvió a pedir visita (se le repregunta cómo se desplaza); dos postulantes (genérico: no se busca personal).
   - Un chat del 24/12 (terminado en 2228) solo se puede leer en el teléfono. El mensaje del 22/12 al ID 31 aparece sin entregar (un solo visto). El contacto del 23/12 solo devolvió una respuesta automática. Los demás del empuje de cierre no han respondido.
   - Correo, bandeja de Meta, comentarios y mensajes de TikTok: sin prospectos.
   - Los borradores de este día dan el precio de la oferta sin mencionar plazo.
+  - **Solicitudes de trabajo (Francisco, 2026-12-28):** se responde solo un texto genérico de que no se busca personal; ya no se pide el CV ni se reenvía a Don Humberto. Texto en `memoria/job-seekers-generic-reply.md`.
   - Borradores en WhatsApp Web (12):
     - tres que solo enviaron el mensaje de inicio o preguntaron la dirección, uno que pidió visita y no podía ese día, una vecina del sector (consulta del sitio): información completa y datos de MSG-07;
     - hombre de 92 años (dio email): información y pide nombres y autovalencia;

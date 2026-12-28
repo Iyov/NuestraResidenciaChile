@@ -20,3 +20,4 @@
 - [Transcribir audios de WhatsApp](whatsapp-audio-transcription.md) — faster-whisper local; descargar el .ogg, transcribir y borrarlo
 - [Correos: revisión y CC](email-review-and-cc.md) — borrador y sí de Francisco antes de enviar; Nico y Cristian en CC con DH
 - [Pagos de Don Humberto](dh-payments-history.md) — transferencias recibidas y baja a $250.000 desde septiembre; revisar en USACH antes de indicar montos
+- [Solicitudes de trabajo: genérico](job-seekers-generic-reply.md) — responder solo que no se busca personal; no pedir ni reenviar CV
