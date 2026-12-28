@@ -437,6 +437,8 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
   - Los borradores de este día dan el precio de la oferta sin mencionar plazo.
   - Francisco envió los 7 borradores del día a las 13:07. Quedaron otros 7 para los IDs 30, 31, 34, 35, 36, 11 y 28: corrigen el plazo de la oferta (15 de enero) y hacen una sola pregunta.
   - La consulta del 13/12 respondió: la persona de 90 años camina sola o con andador tras una caída, se viste sola y necesita ayuda para bañarse. Borrador: propone visita el 29 o el 30/12 y aclara que la evaluación de salud define si se le puede dar ese apoyo. Sin fila hasta que elija día; la elegibilidad la decide Francisco.
+  - Francisco envió los avisos del 15 de enero y la propuesta de visita a las 13:15; quedó anotado en el `Estado` de los IDs 11, 28, 30, 31, 33, 34, 35, 36 y 37. Al ID 31 siguen sin entregársele los mensajes.
+  - El papá "semivalente" es autovalente en general, pero tiene una condición de salud seria que requiere cuidados. Borrador: pregunta edad, qué apoyo necesita y quién lo atiende hoy, y dice que se consultará con el equipo. **Francisco decide** si se consulta con la residencia; sin oferta ni visita por ahora.
   - **Solicitudes de trabajo (Francisco, 2026-12-28):** se responde solo un texto genérico de que no se busca personal; ya no se pide el CV ni se reenvía a Don Humberto. Texto en `memoria/job-seekers-generic-reply.md`.
   - Borradores en WhatsApp Web (12):
     - tres que solo enviaron el mensaje de inicio o preguntaron la dirección, uno que pidió visita y no podía ese día, una vecina del sector (consulta del sitio): información completa y datos de MSG-07;
