@@ -12,6 +12,8 @@ Francisco, 2026-11-01:
 - **Revisa cada correo antes de que salga.** El asistente redacta y deja el borrador en Gmail (o le muestra el texto); envía solo cuando él da el sí para ese correo. Un "responde" o "mándale" no autoriza enviar sin mostrarlo antes.
 - **Nico (Nicolás) y Cristian van en CC** en cada respuesta de los correos con Don Humberto, aunque Don Humberto haya respondido solo al remitente (pasó ese día: su respuesta fue solo "para mí" y la réplica salió sin CC).
 
+- **Excepción acotada (Francisco, 2026-12-29):** si el hijo del caso del ID 33 confirma día y hora de su visita (30 o 31/12), el asistente avisa de inmediato, sin esperar el sí, a Don Humberto (Nico y Cristian en CC), a Frank y a él mismo. Vale solo para esa confirmación y vence al coordinarse la visita o el 2026-12-31. Todo lo demás, y los otros prospectos, siguen necesitando su aprobación.
+
 **Why:** quiere controlar lo que sale a nombre de NRC y que Nico y Cristian estén al tanto de lo que se conversa con Don Humberto.
 
 El mismo día, con su sí explícito, el entorno bloqueó el clic en Enviar de un reenvío ("Unrequested Commit in a Connected App"), aunque horas antes otros envíos habían pasado. Lo que funciona siempre: dejar cada correo completo como borrador (Para, CC, nota) y que Francisco lo envíe desde Borradores.
