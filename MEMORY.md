@@ -446,6 +446,7 @@ Revisado con la hoja viva (`Seguimiento` = Activo y pestaña `Recontacto`) y las
   - **Ayuda para bañarse (Frank, 2026-12-28): la residencia no da ese servicio**; quien lo necesite puede visitar igual. Borrador para la consulta del 13/12: se le aclara y se le ofrece visita el 29 o el 30/12.
   - Dos contactos nuevos del anuncio: uno pide visita (borrador con los datos de MSG-07) y otro busca trabajo (borrador genérico). Sin correos de prospectos ni formularios nuevos (el último es el ID 37).
   - Francisco envió esa noche los WhatsApp (ID 33, Frank, consulta del 13/12 y los dos contactos nuevos). El correo con el desglose para el ID 33 sigue en borrador, con Don Humberto y Cristian en CC a pedido de Francisco para que validen el contenido.
+  - **Flyer con el plazo nuevo (2026-12-28):** `InformesNRC/2026-12/Oferta Nuestra Residencia Chile - hasta 15 enero 2027.png` (fuente `flyer-15-enero.html`), adjunto al borrador del ID 33. Dice "Oferta especial" y "hasta el 15 de enero de 2027"; sirve para el cambio de anuncios y de `/visita/` del 1 de enero. Falta el formato historia.
   - **Solicitudes de trabajo (Francisco, 2026-12-28):** se responde solo un texto genérico de que no se busca personal; ya no se pide el CV ni se reenvía a Don Humberto. Texto en `memoria/job-seekers-generic-reply.md`.
   - Borradores en WhatsApp Web (12):
     - tres que solo enviaron el mensaje de inicio o preguntaron la dirección, uno que pidió visita y no podía ese día, una vecina del sector (consulta del sitio): información completa y datos de MSG-07;
