@@ -1,6 +1,6 @@
 # Planes por día y estadías temporales: textos para redes
 
-Estado: preparado el 2026-12-28, sin publicar; falta el sí de Francisco.
+Estado: publicado el 2026-12-28 a las 23:34 con el sí de Francisco (publicación e historia, Facebook e Instagram).
 
 ## Facebook (imagen feed 1080x1350)
 
