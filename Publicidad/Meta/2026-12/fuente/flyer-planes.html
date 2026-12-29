@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  :root{
+    --verde:#2f6f5e; --verde-osc:#1f4a3f; --verde-logo:#75b482;
+    --crema:#f7f4ec; --texto:#1f2a30; --gris:#51626a; --acento:#e8a13a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{font-family:"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--crema)}
+  .wrap{position:relative;width:1080px;height:1350px;display:flex;flex-direction:column}
+  .foto{position:relative;flex:none;height:430px;background:url("../../../../InformesNRC/2026-12/fuente/flyer/img/Nuestra-Residencia-para-Adultos-Mayores-Autovalentes-en-Las-Condes-06-768x1024.jpg") center 58%/cover}
+  .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,74,63,.55) 0%,rgba(31,74,63,0) 38%,rgba(247,244,236,0) 70%,var(--crema) 100%)}
+  .marca{position:absolute;top:44px;left:56px;z-index:2;display:flex;align-items:center;gap:18px;color:#fff}
+  .marca img{width:92px;height:92px;border-radius:20px;background:#fff;object-fit:cover;padding:4px}
+  .marca b{display:block;font-size:40px;font-weight:700;letter-spacing:.2px;line-height:1.05}
+  .marca span{font-size:24px;opacity:.95}
+  .sello{position:absolute;z-index:3;right:56px;top:330px;width:270px;height:270px;border-radius:50%;
+         background:var(--acento);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;
+         box-shadow:0 14px 34px rgba(0,0,0,.22);transform:rotate(-8deg)}
+  .sello .pct{font-size:112px;font-weight:800;line-height:.9}
+  .sello .off{font-size:34px;font-weight:700;letter-spacing:3px}
+  .cuerpo{flex:1;padding:6px 64px 0;display:flex;flex-direction:column}
+  .kicker{font-size:30px;font-weight:700;letter-spacing:4px;color:var(--verde);text-transform:uppercase}
+  h1{font-size:76px;line-height:1.02;font-weight:800;color:var(--verde-osc);margin:14px 0 30px;max-width:700px}
+  .precios{display:flex;align-items:stretch;gap:26px}
+  .antes,.ahora{border-radius:26px;padding:26px 32px}
+  .antes{background:#fff;border:3px solid #d9d3c4;flex:0 0 330px}
+  .ahora{background:var(--verde);color:#fff;flex:1}
+  .et{font-size:26px;font-weight:600;text-transform:uppercase;letter-spacing:2px;opacity:.8}
+  .antes .monto{font-size:62px;font-weight:700;color:var(--gris);text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:#c0392b;margin-top:8px}
+  .ahora .monto{font-size:88px;font-weight:800;line-height:1;margin-top:8px}
+  .iva{font-size:28px;font-weight:600;opacity:.9}
+  .cond{margin-top:30px;font-size:30px;line-height:1.4;color:var(--texto)}
+  .cond b{color:var(--verde-osc)}
+  .cta{margin-top:auto;background:var(--verde-osc);color:#fff;display:flex;align-items:center;justify-content:space-between;
+       padding:34px 64px;margin-left:-64px;margin-right:-64px}
+  .cta .t1{font-size:40px;font-weight:800}
+  .cta .t2{font-size:26px;opacity:.9;margin-top:4px}
+  .wa{display:flex;align-items:center;gap:16px;background:#1fa855;border-radius:60px;padding:18px 30px;font-size:36px;font-weight:700;white-space:nowrap}
+  .wa svg{width:44px;height:44px}
+
+  /* Formato historia 1080x1920 */
+  body.story,body.story .wrap{height:1920px}
+  html.story{height:1920px}
+  body.story .foto{height:700px}
+  body.story .marca{top:110px}
+  body.story .sello{top:470px;width:300px;height:300px}
+  body.story .sello .pct{font-size:124px}
+  body.story h1{font-size:84px;margin:22px 0 44px;max-width:780px}
+  body.story .precios{gap:22px}
+  body.story .antes{flex:0 0 330px}
+  body.story .ahora .monto{font-size:92px}
+  body.story .cond{font-size:34px;margin-top:40px}
+  body.story .cta{flex-direction:column;align-items:flex-start;gap:26px;padding:48px 64px 230px}
+
+  h1{font-size:70px;max-width:none;margin:8px 0 22px}
+  .pl{display:flex;justify-content:space-between;align-items:center;background:#fff;border:3px solid #d9d3c4;border-radius:24px;padding:18px 30px;margin-bottom:14px}
+  .pl b{display:block;font-size:37px;color:var(--verde-osc)} .pl span{font-size:26px;color:var(--gris)}
+  .pl strong{font-size:58px;line-height:1;color:var(--verde);text-align:right;white-space:nowrap}
+  .pl i{display:block;font-style:normal;font-size:24px;font-weight:600;color:var(--gris);margin-top:4px}
+  .cond{margin-top:8px;font-size:27px;line-height:1.35}
+  .cta{padding:26px 64px}
+  body.story .foto{height:660px}
+  body.story h1{font-size:70px;margin:12px 0 32px;max-width:none}
+  body.story .pl{padding:28px 32px;margin-bottom:22px}
+  body.story .cond{font-size:32px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="foto">
+    <div class="marca">
+      <img src="../../../../InformesNRC/2026-12/fuente/flyer/img/Nuestra-Residencia-Chile-Logo-simple-Con-Texto-768x768.png" alt="">
+      <div><b>Nuestra Residencia</b><span>Adultos mayores autovalentes · Las Condes</span></div>
+    </div>
+  </div>
+  <div class="cuerpo">
+    <div class="kicker">Nuevos planes</div>
+    <h1>Por el día o por unos días</h1>
+    <div class="pl"><div><b>Estadía de día</b><span>10:00 a 19:00 · fin de semana 1,5 UF + IVA</span></div><strong>1,3 UF<i>+ IVA por día</i></strong></div>
+    <div class="pl"><div><b>Plan mensual de día</b><span>De lunes a viernes</span></div><strong>18 UF<i>+ IVA al mes</i></strong></div>
+    <div class="pl"><div><b>Día y noche</b><span>Con habitación y todas las comidas</span></div><strong>3 UF<i>+ IVA por día</i></strong></div>
+    <p class="cond">Día y noche: <b>10 % de descuento</b> en más de 3 días y <b>15 %</b> en más de 7. <b>Temporada alta: 15 % de recargo</b> (enero, febrero, festivos nacionales, Fiestas Patrias y fin de año).</p>
+    <div class="cta">
+      <div><div class="t1">Agenda tu visita</div><div class="t2">Camino Las Flores 10961, Las Condes</div></div>
+      <div class="wa"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5.1.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>+56 9 6529 1181</div>
+    </div>
+  </div>
+</div>
+<script>if(location.search.includes('story')){document.body.classList.add('story');document.documentElement.classList.add('story')}</script>
+</body>
+</html>
