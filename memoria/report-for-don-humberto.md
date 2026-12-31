@@ -43,3 +43,10 @@ Indicaciones de Francisco del 2026-10-13 sobre el informe mensual para Don Humbe
 - Tablas largas: se dividen en dos con subtítulo, y la segunda parte usa `h2_pagina()` (subtítulo con salto de página) para que ninguna página empiece a mitad de tabla.
 - Fuentes del mes: hoja viva (gviz), Google Ads con "Este mes" (solo lectura; costo antes de IVA × 1,19 para el costo por visita y por contacto), Analytics "Adquisición de tráfico" con el rango del mes (sesiones = "visitas a la web"; octubre 351 con ese mismo informe) y los chats de WhatsApp y correos del mes para la tabla de consultas sin fila.
 - **Correo de envío:** Francisco ajustó el de octubre antes de enviarlo: sin el punto de publicidad ni costos, con el teléfono de cada familia nombrada (+569XXXXXXXX), foco "concretar los ingresos del máximo de prospectos posible" y firma solo "Francisco Barrientos". Se manda desde el Gmail de NRC a Don Humberto (piemontechilespa), con Nico y Cristian en CC y el PDF adjunto; el asistente lo deja en Borradores y Francisco lo envía.
+
+## Informe de diciembre (2026-12-31)
+
+- DOCX y PDF en `InformesNRC/2026-12/` y en Drive. Fuente: `2026-12/fuente/contenido_dic.py` con el mismo `build.py`. Para enero: plantilla el de diciembre, `ENCABEZADO = ('Diciembre/2026', 'Enero/2027')`, `PIE_ANTERIOR = 'Jueves 31/Dic/2026'`.
+- Francisco pidió considerar **todo lo implementado en el mes** (sección 5) y **cómo se enfocaron las campañas** (sección 6, tabla Google frente a Facebook e Instagram).
+- La inversión se escribió con el gasto real (unos $86.000) porque pasó de los $80.000: la frase "se mantuvo dentro de ese monto" no era cierta ese mes. Se le avisó; ver si la cambia.
+- Gmail bloquea insertar HTML por script: el cuerpo se escribe con `insertText` y los comandos de negrita y lista.
