@@ -52,3 +52,4 @@ Indicaciones de Francisco del 2026-10-13 sobre el informe mensual para Don Humbe
 - Gmail bloquea insertar HTML por script: el cuerpo se escribe con `insertText` y los comandos de negrita y lista.
 - **Sin repetir familias (Francisco, 2026-12-31):** notó que "Detalle de cada familia" repetía las tablas de perspectivas. Desde diciembre, las más cercanas van solo en ficha (con la línea "Perspectiva") y las más lejanas solo en tabla (contacto, situación y próximo paso). Quiere un informe menos largo.
 - **Sin fechas exactas de implementación o publicación (Francisco, 2026-12-31):** en la sección de lo implementado va solo el mes ("Diciembre 2026").
+- **Columna Estado con detalle (Francisco, 2026-12-31):** nunca solo "Diciembre 2026."; una frase completa con el mes y qué es, para qué sirve o qué resultado dio.
